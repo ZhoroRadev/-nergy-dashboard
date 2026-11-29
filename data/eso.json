@@ -1,11 +1,7 @@
 {
   "source": "https://www.eso.bg/api/last24load.json.php",
-  "fetched_at": "2026-11-29T14:45:00+00:00",
+  "fetched_at": "2026-11-29T15:40:50+00:00",
   "load_mw": [
-    {
-      "timestamp": "2026-11-28T19:00:00+02:00",
-      "value": 6062.0
-    },
     {
       "timestamp": "2026-11-28T20:00:00+02:00",
       "value": 6056.0
