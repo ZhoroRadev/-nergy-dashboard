@@ -1,6 +1,6 @@
 {
   "source": "https://www.eso.bg/api/last24load.json.php",
-  "archive_updated_at": "2026-11-29T16:43:24+00:00",
+  "archive_updated_at": "2026-11-29T17:41:43+00:00",
   "retention_days": 90,
   "load_mw": [
     {
@@ -2326,6 +2326,10 @@
     {
       "timestamp": "2026-11-29T16:00:00+00:00",
       "value": 6493.0
+    },
+    {
+      "timestamp": "2026-11-29T17:00:00+00:00",
+      "value": 6666.0
     }
   ]
 }
