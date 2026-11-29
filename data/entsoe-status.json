@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "source": "ENTSO-E Transparency Platform",
-  "checked_at_utc": "2026-11-29T13:09:16+00:00",
+  "checked_at_utc": "2026-11-29T16:57:52+00:00",
   "coverage": "Bulgaria",
   "mode": "metadata_only",
   "dam": {
     "status": "ok",
-    "intervals": 288,
+    "intervals": 384,
     "earliest_interval_utc": "2026-11-26T23:00:00+00:00",
-    "latest_interval_utc": "2026-11-29T22:45:00+00:00"
+    "latest_interval_utc": "2026-11-30T22:45:00+00:00"
   },
   "generation": {
     "status": "ok",
