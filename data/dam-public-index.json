@@ -1,6 +1,10 @@
 {
-  "updated_at_utc": "2026-12-05T21:59:16+00:00",
+  "updated_at_utc": "2026-12-06T20:52:18+00:00",
   "available_days": [
+    {
+      "date": "2026-12-07",
+      "path": "data/dam-2026-12-07.json"
+    },
     {
       "date": "2026-12-06",
       "path": "data/dam-2026-12-06.json"
