@@ -1794,6 +1794,20 @@
         "latest_interval_utc": "2026-12-05T20:00:00+00:00",
         "production_type_count": 11
       }
+    },
+    {
+      "checked_at_utc": "2026-12-06T13:24:30+00:00",
+      "dam": {
+        "intervals": 384,
+        "earliest_interval_utc": "2026-12-03T23:00:00+00:00",
+        "latest_interval_utc": "2026-12-07T22:45:00+00:00"
+      },
+      "generation": {
+        "intervals": 57,
+        "earliest_interval_utc": "2026-12-04T00:00:00+00:00",
+        "latest_interval_utc": "2026-12-06T08:00:00+00:00",
+        "production_type_count": 11
+      }
     }
   ]
 }
