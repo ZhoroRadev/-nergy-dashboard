@@ -1,15 +1,15 @@
 {
-  "updated_at_utc": "2026-12-08T23:44:29+00:00",
+  "updated_at_utc": "2026-12-10T03:32:52+00:00",
   "source": "ENTSO-E Transparency Platform (A44)",
   "publication_enabled": true,
   "days": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "complete": true,
       "intervals": 96
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "complete": false
     }
   ],
