@@ -1,6 +1,6 @@
 {
   "source": "https://www.eso.bg/api/last24load.json.php",
-  "archive_updated_at": "2026-12-19T01:04:25+00:00",
+  "archive_updated_at": "2026-12-19T06:49:41+00:00",
   "retention_days": 90,
   "load_mw": [
     {
@@ -4182,6 +4182,30 @@
     {
       "timestamp": "2026-12-19T01:00:00+00:00",
       "value": 5351.0
+    },
+    {
+      "timestamp": "2026-12-19T02:00:00+00:00",
+      "value": 5106.0
+    },
+    {
+      "timestamp": "2026-12-19T03:00:00+00:00",
+      "value": 5061.0
+    },
+    {
+      "timestamp": "2026-12-19T04:00:00+00:00",
+      "value": 5070.0
+    },
+    {
+      "timestamp": "2026-12-19T05:00:00+00:00",
+      "value": 5102.0
+    },
+    {
+      "timestamp": "2026-12-19T06:00:00+00:00",
+      "value": 5214.0
+    },
+    {
+      "timestamp": "2026-12-19T07:00:00+00:00",
+      "value": 5424.0
     }
   ]
 }
