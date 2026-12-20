@@ -1,6 +1,10 @@
 {
-  "updated_at_utc": "2026-12-19T17:14:57+00:00",
+  "updated_at_utc": "2026-12-20T17:28:29+00:00",
   "available_days": [
+    {
+      "date": "2026-12-21",
+      "path": "data/dam-2026-12-21.json"
+    },
     {
       "date": "2026-12-20",
       "path": "data/dam-2026-12-20.json"
@@ -52,10 +56,6 @@
     {
       "date": "2026-12-08",
       "path": "data/dam-2026-12-08.json"
-    },
-    {
-      "date": "2026-12-07",
-      "path": "data/dam-2026-12-07.json"
     }
   ],
   "source": "ENTSO-E Transparency Platform (A44)",
